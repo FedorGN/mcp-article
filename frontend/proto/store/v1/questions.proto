@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package store.v1;
+
+service StoreQuestions {
+  rpc Ask(AskRequest) returns (AskResponse);
+}
+
+message AskRequest {
+  string question = 1;
+}
+
+message AskResponse {
+  uint64 user_count = 1;
+  string answer = 2;
+}
